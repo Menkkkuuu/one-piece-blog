@@ -1,7 +1,7 @@
 <?php if ($featured): ?>
 <section class="hero" aria-label="Выбор редакции">
 <?php foreach ($featured as $i => $story): ?>
-<article class="slide" <?= $i ? 'hidden' : '' ?>>
+<article class="slide" data-slug="<?= h($story['slug']) ?>" <?= $i ? 'hidden' : '' ?>>
 <img src="/<?= h($story['cover']) ?>" alt="" <?= $i ? 'loading="lazy"' : 'fetchpriority="high"' ?>>
 <div class="intro">
 <div class="kicker"><span>★</span> Выбор редакции</div>

@@ -50,7 +50,11 @@ main{min-height:78vh}
 .dots [aria-pressed=true]:before{width:29px;background:var(--gold)}
 .controls{gap:10px}
 .hero .controls{right:3%;bottom:clamp(62px,5.5vw,81px)}
-.slide:first-child img{object-position:center 25%}
+.slide[data-slug="luffy"] img{object-position:center 25%}
+.slide[data-slug="gear-5"] img{left:auto;width:61%;object-position:center 45%}
+.slide[data-slug="gear-5"]:after{background:linear-gradient(90deg,#0d162a 0%,#0d162a 39%,#0d162ad9 43%,transparent 62%),linear-gradient(0deg,#060d1d99,transparent 25%)}
+.slide[data-slug="gear-5"] .intro{width:48%}
+.slide[data-slug="gear-5"] h1{font-size:clamp(36px,3.8vw,56px)}
 .controls button,.close{width:43px;height:43px;border-radius:50%;display:grid;place-content:center;background:#08112180;border:1px solid #ffffff70;font:normal 32px/1 Arial;padding-bottom:4px}
 .feed{margin:45px 0 70px}
 .heading,.neighbors,footer .wrap{justify-content:space-between;gap:16px}
@@ -121,7 +125,10 @@ dialog .controls{justify-content:center;margin-top:12px}
  .hero{margin-top:18px;border-radius:15px}
  .slide{min-height:500px;align-items:flex-end}
  .slide img{object-position:72% center;height:68%}
- .slide:first-child img{object-position:95% center}
+ .slide[data-slug="luffy"] img{object-position:95% center}
+ .slide[data-slug="gear-5"] img{width:100%;height:auto;max-height:68%;object-position:center 42%}
+ .slide[data-slug="gear-5"] .intro{width:100%;padding-top:clamp(170px,48vw,255px)}
+ .slide[data-slug="gear-5"]:after{background:linear-gradient(0deg,#0e1828 0%,#0e1828 55%,transparent 80%)}
  .slide:after{background:linear-gradient(0deg,#0e1828 24%,#0e1828ed 43%,#0e182800 77%)}
  .intro{width:100%;padding:175px 20px 66px}
  .intro h1{font-size:36px;margin:8px 0 12px}

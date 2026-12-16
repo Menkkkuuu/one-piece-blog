@@ -1,0 +1,30 @@
+SET NAMES utf8mb4;
+
+CREATE TABLE users (
+    id INT UNSIGNED PRIMARY KEY AUTO_INCREMENT,
+    login VARCHAR(80) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE posts (
+    id INT UNSIGNED PRIMARY KEY AUTO_INCREMENT,
+    slug VARCHAR(160) NOT NULL UNIQUE,
+    title VARCHAR(150) NOT NULL,
+    body MEDIUMTEXT NOT NULL,
+    topic ENUM('characters','arcs','world') NOT NULL,
+    cover VARCHAR(255) NOT NULL,
+    published_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    featured TINYINT(1) NOT NULL DEFAULT 0,
+    revision INT UNSIGNED NOT NULL DEFAULT 1,
+    INDEX by_topic (topic,id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE post_images (
+    id INT UNSIGNED PRIMARY KEY AUTO_INCREMENT,
+    post_id INT UNSIGNED NOT NULL,
+    path VARCHAR(255) NOT NULL,
+    caption VARCHAR(180) NOT NULL DEFAULT '',
+    position SMALLINT UNSIGNED NOT NULL,
+    FOREIGN KEY (post_id) REFERENCES posts(id) ON DELETE CASCADE,
+    INDEX by_post (post_id,position)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

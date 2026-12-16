@@ -1,0 +1,7 @@
+/config.php
+/public_html/uploads/*
+!/public_html/uploads/.htaccess
+/.idea/
+.DS_Store
+*.log
+*.zip

@@ -10,11 +10,11 @@
 <option value="<?= $key ?>" <?= $post['topic'] === $key ? 'selected' : '' ?>><?= $label ?></option><?php endforeach ?></select></label>
 <label>Текст статьи<textarea rows="13" name="body" maxlength="30000" required><?= h($post['body']) ?></textarea></label>
 <p>JPEG, PNG или WebP до 5 МБ и 10 Мп. Водяной знак GRAND LINE появится после сохранения.</p>
-<?php if ($id): ?><img class="thumb" src="/<?= h($post['cover']) ?>" alt="Текущая обложка"><?php endif ?>
+<?php if ($id): ?><img class="thumb" src="<?= h(imageUrl($post['cover'])) ?>" alt="Текущая обложка"><?php endif ?>
 <label><?= $id ? 'Заменить обложку' : 'Обложка' ?><input type="file" name="cover" accept="image/png,image/jpeg,image/webp" <?= $id ? '' : 'required' ?>></label>
 <div class="previews"></div>
 <div class="previews"><?php foreach ($images as $image): ?>
-<label><img class="thumb" src="/<?= h($image['path']) ?>" alt="Фотография галереи"><input type="checkbox" name="remove[]" value="<?= $image['id'] ?>"> Убрать</label>
+<label><img class="thumb" src="<?= h(imageUrl($image['path'])) ?>" alt="Фотография галереи"><input type="checkbox" name="remove[]" value="<?= $image['id'] ?>"> Убрать</label>
 <?php endforeach ?></div>
 <label>Галерея · от 1 до 6 изображений<input type="file" name="gallery[]" accept="image/png,image/jpeg,image/webp" multiple <?= $id ? '' : 'required' ?>></label>
 <div class="previews"></div>

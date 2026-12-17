@@ -2,7 +2,7 @@
 <section class="hero" aria-label="Выбор редакции">
 <?php foreach ($featured as $i => $story): ?>
 <article class="slide" data-slug="<?= h($story['slug']) ?>" <?= $i ? 'hidden' : '' ?>>
-<img src="/<?= h($story['cover']) ?>" alt="" <?= $i ? 'loading="lazy"' : 'fetchpriority="high"' ?>>
+<img src="<?= h(imageUrl($story['cover'])) ?>" alt="" <?= $i ? 'loading="lazy"' : 'fetchpriority="high"' ?>>
 <div class="intro">
 <div class="kicker"><span>★</span> Выбор редакции</div>
 <h1><?= h($story['title']) ?></h1>
@@ -27,7 +27,7 @@
 <div class="cards">
 <?php foreach ($posts as $index => $item): ?>
 <a class="card" href="<?= linkTo($item) ?>">
-<div class="picture"><img src="/<?= h($item['cover']) ?>" alt="" <?= $index>2 ? 'loading="lazy"' : '' ?>><span class="tag <?= $item['topic'] ?>"><?= TOPICS[$item['topic']] ?></span></div>
+<div class="picture"><img src="<?= h(imageUrl($item['cover'])) ?>" alt="" <?= $index>2 ? 'loading="lazy"' : '' ?>><span class="tag <?= $item['topic'] ?>"><?= TOPICS[$item['topic']] ?></span></div>
 <div class="meta"><?= dateLabel($item['published_at']) ?> <i></i> <?= readTime($item['body']) ?> мин чтения</div>
 <h3><?= h($item['title']) ?></h3>
 <p><?= h(excerpt($item['body'])) ?></p>

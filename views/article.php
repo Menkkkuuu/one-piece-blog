@@ -2,14 +2,14 @@
 <a class="back" href="/?topic=<?= $topic ?>"><?= TOPICS[$topic] ?></a>
 <h1><?= h($post['title']) ?></h1>
 <div class="meta"><?= dateLabel($post['published_at']) ?> <i></i> <?= readTime($post['body']) ?> мин чтения</div>
-<img class="cover" src="/<?= h($post['cover']) ?>" alt="<?= h($post['title']) ?>">
+<img class="cover" src="<?= h(imageUrl($post['cover'])) ?>" alt="<?= h($post['title']) ?>">
 <div class="prose"><?php foreach (preg_split('/\R\s*\R/u', $post['body']) as $paragraph): ?>
 <p><?= nl2br(h($paragraph)) ?></p>
 <?php endforeach ?></div>
 <h2>Галерея</h2>
 <div class="gallery">
 <?php foreach ($images as $i => $img): ?>
-<button aria-label="Увеличить изображение <?= $i+1 ?>"><img src="/<?= h($img['path']) ?>" alt="<?= h($img['caption'] ?: 'Иллюстрация ' . ($i+1)) ?>"></button>
+<button aria-label="Увеличить изображение <?= $i+1 ?>"><img src="<?= h(imageUrl($img['path'])) ?>" alt="<?= h($img['caption'] ?: 'Иллюстрация ' . ($i+1)) ?>"></button>
 <?php endforeach ?>
 </div>
 <dialog aria-label="Просмотр галереи">

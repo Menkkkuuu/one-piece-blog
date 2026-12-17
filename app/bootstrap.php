@@ -41,6 +41,17 @@ function h(mixed $value): string
     return htmlspecialchars((string)$value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
+function imageUrl(string $path): string
+{
+    $url = '/' . $path;
+    // У загруженных редактором файлов уже есть уникальные имена.
+    if (!str_starts_with($path, 'assets/art/')) {
+        return $url;
+    }
+    $file = ROOT . '/public_html/' . $path;
+    return is_file($file) ? $url . '?v=' . filemtime($file) : $url;
+}
+
 function field(array $input, string $key): string
 {
     return is_string($input[$key] ?? null) ? trim($input[$key]) : '';

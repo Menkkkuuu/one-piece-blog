@@ -4,7 +4,7 @@
 
 Русскоязычный фан-блог о One Piece размещён на InfinityFree. Сайт работает на PHP 8.4 и MySQL. В стартовой базе 16 статей о персонажах, мире и арках One Piece. У каждой статьи есть обложка и галерея из двух иллюстраций.
 
-![Луффи на берегу](public_html/assets/art/luffy.jpg)
+![Луффи в соломенной шляпе](public_html/assets/art/luffy.jpg)
 
 ## Запуск на компьютере
 
@@ -50,4 +50,24 @@ php -d upload_max_filesize=5M -d post_max_size=40M -S 127.0.0.1:8137 -t public_h
 
 ## Материалы
 
-Тексты созданы для учебного фан-журнала. Иллюстрации подготовлены с помощью ImageGen. One Piece — произведение Эйитиро Оды. Шрифты Manrope и Oswald распространяются по SIL Open Font License, файлы лицензий находятся в `public_html/assets/fonts`.
+Тексты созданы для учебного фан-журнала. Обложка «Пятый гир» сохранена из первой версии блога. Остальные изображения подобраны из открытых интернет-источников. Ссылки на них приведены ниже. One Piece — произведение Эйитиро Оды. Шрифты Manrope и Oswald распространяются по SIL Open Font License, файлы лицензий находятся в `public_html/assets/fonts`.
+
+### Источники изображений
+
+- [chopper.jpg](<https://cdn.wallpapersafari.com/83/75/CqgWXU.jpg>)
+- [crew.jpg](<https://www.denofgeek.com/wp-content/uploads/2020/07/One-Piece-Full-Cast-Header-Image.jpg?fit=2560%2C1440>)
+- [egghead.jpg](<https://static.promediateknologi.id/crop/0x0%3A0x0/0x0/webp/photo/p2/74/2024/08/06/1348730-2960851601.png>)
+- [fruit.jpg](<https://staticg.sportskeeda.com/editor/2024/10/b6411-17284801385577-1920.jpg>)
+- [haki.jpg](<https://images.everyeye.it/img-notizie/one-piece-1010-scontro-conquistatori-mare-v3-510564-1280x720.webp>)
+- [luffy.jpg](<https://images3.alphacoders.com/134/1347131.png>)
+- [marineford.jpg](<https://gamek.mediacdn.vn/133514250583805952/2020/4/10/photo-1-15865316831111027856332.jpg>)
+- [merry.jpg](<https://images5.alphacoders.com/132/1329624.png>)
+- [nami.jpg](<https://fwmedia.fandomwire.com/wp-content/uploads/2024/04/09140241/nami-drawing-map.jpg>)
+- [pose.jpg](<https://staticg.sportskeeda.com/editor/2025/07/b71ca-17516449710833-1920.jpg>)
+- [robin.jpg](<https://www.cultture.com/pics/2024/11/10-highlights-to-expect-in-the-return-of-this-iconic-one-piece-saga-0.webp>)
+- [sanji.jpg](<https://cdn.sweezy-wallpapers.com/wallpapers/74a79b3b-fc85-4b77-a560-492f0f22991a/sanji-kitchen-cooking-anime-desktop-wallpaper-variant_2k.jpg>)
+- [shanks.jpg](<https://cdn.sweezy-wallpapers.com/wallpapers/b93d4968-b632-40f9-829f-03f32ef67a7f/red-haired-shanks-one-piece-emperor-haki-intensity-desktop-wallpaper-5k-variant_2k.jpg>)
+- [sky.jpg](<https://wallpapers.com/images/file/skypiea-3840-x-2160-wallpaper-xx8vgo45qj4yum1c.jpg>)
+- [treasure.jpg](<https://serieously.ouest-france.fr/app/uploads/2022/06/one-piece-tresor.jpg>)
+- [wano.jpg](<https://video.squarespace-cdn.com/content/v1/5fe4caeadae61a2f19719512/f30ba9a8-543e-4895-b0c2-cea6ec3e1d02/thumbnail>)
+- [zoro.jpg](<https://wallpapers-clan.com/wp-content/uploads/2025/06/zoro-green-flame-sword-strike-epic-anime-style-desktop-wallpaper-preview.jpg>)
